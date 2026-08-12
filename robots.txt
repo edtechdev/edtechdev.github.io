@@ -52,7 +52,8 @@ Allow: /
 User-agent: Meta-ExternalAgent
 Allow: /
 
-# Site map
+# Site maps
+Sitemap: https://edtechdev.github.io/sitemap.xml
 Sitemap: https://edtechdev.github.io/aied/sitemap-index.xml
 
 # Signals that the site permits AI training, search, and AI input (agent-ready)
